@@ -1,0 +1,96 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Top contact bar */
+.top-bar {
+    background: #f2f2f2;
+    padding: 5px 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px; 
+    
+
+}
+
+/* Header / Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+header .logo img {
+    height: 70px;
+
+  margin-right: 10px;
+  margin-left: 100px;
+}
+
+header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #007bff;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    background-image: url("images/image_1.jpeg"); /* Replace with your own image */
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero h1 {
+    position: relative;
+    font-size: 48px;
+    z-index: 2;
+}
+
+.hero hr {
+    width: 120px;
+    margin-top: 10px;
+    border: 2px solid white;
+    z-index: 2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header nav {
+        display: block;
+        text-align: center;
+    }
+    header nav a {
+        display: block;
+        margin: 8px 0;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+}
